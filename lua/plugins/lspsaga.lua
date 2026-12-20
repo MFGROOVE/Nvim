@@ -16,6 +16,11 @@ return {
 			symbol_in_winbar = {
 				enable = true,
 			},
+			-- Rola o hover (e os previews do lspsaga) sem entrar na janela flutuante
+			scroll_preview = {
+				scroll_down = "<C-j>",
+				scroll_up = "<C-k>",
+			},
 		})
 
 		local opts = { noremap = true, silent = true }
